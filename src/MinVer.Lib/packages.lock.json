@@ -28,9 +28,9 @@
       },
       "Sealant": {
         "type": "Direct",
-        "requested": "[1.0.0-rc.2, )",
-        "resolved": "1.0.0-rc.2",
-        "contentHash": "HdJ8edWwHpQ4FbNzmhT+PeJ+xv/ap/PFc4UZ65KDqSnNvOalLc7jk5gpEXrxuVLW4EG7j/7VloU+/U/hEq8frw=="
+        "requested": "[1.0.0, )",
+        "resolved": "1.0.0",
+        "contentHash": "SUBnI+1d2jK+vwaGTj5dqdQmnCKsxIRORTiWbLkaWFiQYrRO5PliuJ8Xi4gg1YXLRv7QiqfuH4ZETN+fZHqnVA=="
       }
     },
     "net11.0": {
@@ -60,9 +60,9 @@
       },
       "Sealant": {
         "type": "Direct",
-        "requested": "[1.0.0-rc.2, )",
-        "resolved": "1.0.0-rc.2",
-        "contentHash": "HdJ8edWwHpQ4FbNzmhT+PeJ+xv/ap/PFc4UZ65KDqSnNvOalLc7jk5gpEXrxuVLW4EG7j/7VloU+/U/hEq8frw=="
+        "requested": "[1.0.0, )",
+        "resolved": "1.0.0",
+        "contentHash": "SUBnI+1d2jK+vwaGTj5dqdQmnCKsxIRORTiWbLkaWFiQYrRO5PliuJ8Xi4gg1YXLRv7QiqfuH4ZETN+fZHqnVA=="
       }
     }
   }

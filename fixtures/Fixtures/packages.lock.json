@@ -10,9 +10,9 @@
       },
       "Sealant": {
         "type": "Direct",
-        "requested": "[1.0.0-alpha.2, )",
-        "resolved": "1.0.0-alpha.2",
-        "contentHash": "H7VYarv8m8bRAWrL8CwTHPWl9NihI7JEBVy5cSbbSAbq3wua7SzVbNH2Goy/X+XhkHjgh+9p1/IZ5nTyvlc8Tw=="
+        "requested": "[1.0.0-rc.2, )",
+        "resolved": "1.0.0-rc.2",
+        "contentHash": "HdJ8edWwHpQ4FbNzmhT+PeJ+xv/ap/PFc4UZ65KDqSnNvOalLc7jk5gpEXrxuVLW4EG7j/7VloU+/U/hEq8frw=="
       },
       "SimpleExec": {
         "type": "Direct",
@@ -30,9 +30,9 @@
       },
       "Sealant": {
         "type": "Direct",
-        "requested": "[1.0.0-alpha.2, )",
-        "resolved": "1.0.0-alpha.2",
-        "contentHash": "H7VYarv8m8bRAWrL8CwTHPWl9NihI7JEBVy5cSbbSAbq3wua7SzVbNH2Goy/X+XhkHjgh+9p1/IZ5nTyvlc8Tw=="
+        "requested": "[1.0.0-rc.2, )",
+        "resolved": "1.0.0-rc.2",
+        "contentHash": "HdJ8edWwHpQ4FbNzmhT+PeJ+xv/ap/PFc4UZ65KDqSnNvOalLc7jk5gpEXrxuVLW4EG7j/7VloU+/U/hEq8frw=="
       },
       "SimpleExec": {
         "type": "Direct",

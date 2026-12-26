@@ -4,10 +4,10 @@ internal static class Git
 {
     private static readonly char[] NewLineChars = ['\r', '\n',];
 
-    public static async Task<bool> IsWorkingDirectoryAsync(string directory, ILogger log) =>
+    internal static async Task<bool> IsWorkingDirectoryAsync(string directory, ILogger log) =>
         await GitCommand.TryRunAsync("status --porcelain", directory, log) is not null;
 
-    public static async Task<Commit?> TryGetHeadAsync(string directory, ILogger log)
+    internal static async Task<Commit?> TryGetHeadAsync(string directory, ILogger log)
     {
         if (await GitCommand.TryRunAsync("log --pretty=format:\"%H %P\"", directory, log) is not { } output)
         {
@@ -33,7 +33,7 @@ internal static class Git
         return commits.Values.First();
     }
 
-    public static async Task<IEnumerable<(string Name, string Sha)>> GetTagsAsync(string directory, ILogger log) =>
+    internal static async Task<IEnumerable<(string Name, string Sha)>> GetTagsAsync(string directory, ILogger log) =>
         await GitCommand.TryRunAsync("show-ref --tags --dereference", directory, log) is { } output
             ? output
                 .Split(NewLineChars, StringSplitOptions.RemoveEmptyEntries)

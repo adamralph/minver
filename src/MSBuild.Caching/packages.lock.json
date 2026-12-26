@@ -8,6 +8,12 @@
         "resolved": "2.0.5",
         "contentHash": "8LrlvI1KpjjJ4VGSqZ16yoOCKlQnYS+Y8rYNifNrscmVh5anJcF9E4e0NiDP30BHBMUbkoJ5KdcxoRWM7Pz9Aw=="
       },
+      "Enamel": {
+        "type": "Direct",
+        "requested": "[1.0.0-beta.1, )",
+        "resolved": "1.0.0-beta.1",
+        "contentHash": "rRHtF99atGa2AbImTl7mZeLBnztkUBpIXmSe2sm/xBcO5aFalDFbAiEvfzZcA77Q2LJjmyknR15qz78i9ae+TQ=="
+      },
       "Microsoft.Build.Utilities.Core": {
         "type": "Direct",
         "requested": "[18.0.2, )",
@@ -201,6 +207,12 @@
         "requested": "[2.0.5, )",
         "resolved": "2.0.5",
         "contentHash": "8LrlvI1KpjjJ4VGSqZ16yoOCKlQnYS+Y8rYNifNrscmVh5anJcF9E4e0NiDP30BHBMUbkoJ5KdcxoRWM7Pz9Aw=="
+      },
+      "Enamel": {
+        "type": "Direct",
+        "requested": "[1.0.0-beta.1, )",
+        "resolved": "1.0.0-beta.1",
+        "contentHash": "rRHtF99atGa2AbImTl7mZeLBnztkUBpIXmSe2sm/xBcO5aFalDFbAiEvfzZcA77Q2LJjmyknR15qz78i9ae+TQ=="
       },
       "Microsoft.Build.Utilities.Core": {
         "type": "Direct",

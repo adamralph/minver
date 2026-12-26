@@ -26,7 +26,7 @@ internal sealed class Options
     }
 
 #if MINVER_CLI
-    public static bool TryParseEnvVars([NotNullWhen(returnValue: true)] out Options? options)
+    internal static bool TryParseEnvVars([NotNullWhen(returnValue: true)] out Options? options)
     {
         options = null;
 
@@ -120,7 +120,7 @@ internal sealed class Options
     }
 #endif
 
-    public static bool TryParse(
+    internal static bool TryParse(
         string? autoIncrementOption,
         string? buildMetaOption,
         string? defaultPreReleaseIdentifiersOption,
@@ -185,7 +185,7 @@ internal sealed class Options
     }
 
 #if MINVER_CLI
-    public Options Mask(Options other) => new(
+    internal Options Mask(Options other) => new(
         AutoIncrement ?? other.AutoIncrement,
         BuildMeta ?? other.BuildMeta,
         DefaultPreReleaseIdentifiers ?? other.DefaultPreReleaseIdentifiers,
@@ -196,19 +196,19 @@ internal sealed class Options
         VersionOverride ?? other.VersionOverride);
 #endif
 
-    public VersionPart? AutoIncrement { get; }
+    internal VersionPart? AutoIncrement { get; }
 
-    public string? BuildMeta { get; }
+    internal string? BuildMeta { get; }
 
-    public IReadOnlyCollection<string>? DefaultPreReleaseIdentifiers { get; }
+    internal IReadOnlyCollection<string>? DefaultPreReleaseIdentifiers { get; }
 
-    public bool? IgnoreHeight { get; }
+    internal bool? IgnoreHeight { get; }
 
-    public MajorMinor? MinMajorMinor { get; }
+    internal MajorMinor? MinMajorMinor { get; }
 
-    public string? TagPrefix { get; }
+    internal string? TagPrefix { get; }
 
-    public Verbosity? Verbosity { get; }
+    internal Verbosity? Verbosity { get; }
 
-    public Lib.Version? VersionOverride { get; }
+    internal Lib.Version? VersionOverride { get; }
 }

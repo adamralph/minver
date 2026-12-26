@@ -2,11 +2,11 @@ namespace MinVer.Lib;
 
 internal sealed class Commit(string sha)
 {
-    public string Sha { get; } = sha;
+    internal string Sha { get; } = sha;
 
-    public string ShortSha => Sha[..Math.Min(7, Sha.Length)];
+    internal string ShortSha => Sha[..Math.Min(7, Sha.Length)];
 
-    public List<Commit> Parents { get; } = [];
+    internal List<Commit> Parents { get; } = [];
 
     public override string ToString() => ShortSha;
 }

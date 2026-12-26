@@ -8,6 +8,12 @@
         "resolved": "6.3.0-rc.1",
         "contentHash": "r5gfYGJnEhC4CAfe1N+RzisKfLv0nFGnm3xI8SxwxUZ24+Bj+iBlPnsFeuu+t1Xxl+1I53yi2iqmipTcJTrAsg=="
       },
+      "Enamel": {
+        "type": "Direct",
+        "requested": "[1.0.0-beta.1, )",
+        "resolved": "1.0.0-beta.1",
+        "contentHash": "rRHtF99atGa2AbImTl7mZeLBnztkUBpIXmSe2sm/xBcO5aFalDFbAiEvfzZcA77Q2LJjmyknR15qz78i9ae+TQ=="
+      },
       "Microsoft.VisualStudio.Threading.Analyzers": {
         "type": "Direct",
         "requested": "[18.7.23, )",

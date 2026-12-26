@@ -163,19 +163,19 @@ public static class Versioner
 
     private sealed class Candidate(Commit commit, int height, string tag, Version version, int index)
     {
-        public Commit Commit { get; } = commit;
+        internal Commit Commit { get; } = commit;
 
-        public int Height { get; } = height;
+        internal int Height { get; } = height;
 
-        public string Tag { get; } = tag;
+        internal string Tag { get; } = tag;
 
-        public Version Version { get; } = version;
+        internal Version Version { get; } = version;
 
-        public int Index { get; } = index;
+        internal int Index { get; } = index;
 
         public override string ToString() => ToString(0, 0, 0);
 
-        public string ToString(int tagWidth, int versionWidth, int heightWidth) =>
+        internal string ToString(int tagWidth, int versionWidth, int heightWidth) =>
             $"{{ {nameof(Commit)}: {Commit.ShortSha}, {nameof(Tag)}: {$"'{Tag}',".PadRight(tagWidth + 3)} {nameof(Version)}: {$"{Version},".PadRight(versionWidth + 1)} {nameof(Height)}: {Height.ToString(CultureInfo.CurrentCulture).PadLeft(heightWidth)} }}";
     }
 }

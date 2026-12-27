@@ -59,12 +59,6 @@ internal sealed class Options
             defaultPreReleaseIdentifiers = defaultPreReleaseIdentifiersEnvVar.Split('.');
         }
 
-        if (GetEnvVar("MinVerDefaultPreReleasePhase") is not null)
-        {
-            Logger.ErrorDefaultPreReleasePhaseEnvVar();
-            return false;
-        }
-
         var ignoreHeightEnvVar = GetEnvVar("MinVerIgnoreHeight");
         if (!string.IsNullOrEmpty(ignoreHeightEnvVar))
         {

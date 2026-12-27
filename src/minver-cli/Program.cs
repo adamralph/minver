@@ -10,7 +10,6 @@ workDirArg.AcceptLegalFilePathsOnly();
 Option<string?> autoIncrementOption = new("--auto-increment", "-a") { Description = $"{VersionPartExtensions.ValidValues}", };
 Option<string?> buildMetaOption = new("--build-metadata", "-b");
 Option<string?> defaultPreReleaseIdentifiersOption = new("--default-pre-release-identifiers", "-p") { Description = "alpha.0 (default), preview.0, etc.", };
-Option<string?> defaultPreReleasePhaseOption = new("--default-pre-release-phase", "-d") { Description = "alpha (default), preview, etc.", };
 Option<bool?> ignoreHeightOption = new("--ignore-height", "-i") { Description = "Use the latest tag (or root commit) as-is, without adding height", };
 Option<string?> minMajorMinorOption = new("--minimum-major-minor", "-m") { Description = MajorMinor.ValidValues, };
 Option<string?> tagPrefixOption = new("--tag-prefix", "-t");
@@ -27,7 +26,6 @@ RootCommand cmd = new($"MinVer CLI {informationalVersion}")
     autoIncrementOption,
     buildMetaOption,
     defaultPreReleaseIdentifiersOption,
-    defaultPreReleasePhaseOption,
     ignoreHeightOption,
     minMajorMinorOption,
     tagPrefixOption,
@@ -44,7 +42,6 @@ RootCommand cmd =
     autoIncrementOption,
     buildMetaOption,
     defaultPreReleaseIdentifiersOption,
-    defaultPreReleasePhaseOption,
     ignoreHeightOption,
     minMajorMinorOption,
     tagPrefixOption,
@@ -57,20 +54,6 @@ RootCommand cmd =
 
 cmd.SetAction(async cmdLine =>
 {
-#if MINVER
-    if (!string.IsNullOrEmpty(cmdLine.GetValue(defaultPreReleasePhaseOption)))
-    {
-        Logger.ErrorDefaultPreReleasePhase();
-        return 2;
-    }
-#else
-    if (cmdLine.GetValue(defaultPreReleasePhaseOption) is not null)
-    {
-        Logger.ErrorDefaultPreReleasePhaseCliOption();
-        return 2;
-    }
-#endif
-
     var workDir = cmdLine.GetValue(workDirArg)!;
 
     if (!Directory.Exists(workDir))

@@ -26,8 +26,8 @@ internal static class VerbosityMap
     }
 
     // spell-checker:disable
-    public static string ValidValues => "e[rror], w[arn], i[nfo] (default), d[ebug], or t[race] (case insensitive)";
+    internal static string ValidValues => "e[rror], w[arn], i[nfo] (default), d[ebug], or t[race] (case insensitive)";
 
     // spell-checker:enable
-    public static bool TryMap(string value, [NotNullWhen(returnValue: true)] out Verbosity? verbosity) => Map.TryGetValue(value, out verbosity);
+    internal static bool TryMap(string value, [NotNullWhen(returnValue: true)] out Verbosity? verbosity) => Map.TryGetValue(value, out verbosity);
 }

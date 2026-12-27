@@ -4,7 +4,7 @@ namespace Tests.Lib.Fixtures;
 
 internal sealed class NullLogger : ILogger
 {
-    public static readonly NullLogger Instance =
+    internal static readonly NullLogger Instance =
         new();
 
     private NullLogger()

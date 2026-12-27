@@ -2,6 +2,12 @@
   "version": 2,
   "dependencies": {
     "net11.0": {
+      "Enamel": {
+        "type": "Direct",
+        "requested": "[1.0.0-beta.1, )",
+        "resolved": "1.0.0-beta.1",
+        "contentHash": "rRHtF99atGa2AbImTl7mZeLBnztkUBpIXmSe2sm/xBcO5aFalDFbAiEvfzZcA77Q2LJjmyknR15qz78i9ae+TQ=="
+      },
       "GitHubActionsTestLogger": {
         "type": "Direct",
         "requested": "[3.0.5, )",

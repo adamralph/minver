@@ -14,7 +14,7 @@ internal sealed class TestLogger : ILogger
 
     public bool IsWarnEnabled => true;
 
-    public IReadOnlyCollection<LogMessage> Messages => _messages;
+    internal IReadOnlyCollection<LogMessage> Messages => _messages;
 
     public bool Trace(string message)
     {

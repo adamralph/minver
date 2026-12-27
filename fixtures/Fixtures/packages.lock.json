@@ -2,6 +2,12 @@
   "version": 2,
   "dependencies": {
     "net10.0": {
+      "Enamel": {
+        "type": "Direct",
+        "requested": "[1.0.0-beta.1, )",
+        "resolved": "1.0.0-beta.1",
+        "contentHash": "rRHtF99atGa2AbImTl7mZeLBnztkUBpIXmSe2sm/xBcO5aFalDFbAiEvfzZcA77Q2LJjmyknR15qz78i9ae+TQ=="
+      },
       "Microsoft.VisualStudio.Threading.Analyzers": {
         "type": "Direct",
         "requested": "[18.7.23, )",
@@ -22,6 +28,12 @@
       }
     },
     "net11.0": {
+      "Enamel": {
+        "type": "Direct",
+        "requested": "[1.0.0-beta.1, )",
+        "resolved": "1.0.0-beta.1",
+        "contentHash": "rRHtF99atGa2AbImTl7mZeLBnztkUBpIXmSe2sm/xBcO5aFalDFbAiEvfzZcA77Q2LJjmyknR15qz78i9ae+TQ=="
+      },
       "Microsoft.VisualStudio.Threading.Analyzers": {
         "type": "Direct",
         "requested": "[18.7.23, )",

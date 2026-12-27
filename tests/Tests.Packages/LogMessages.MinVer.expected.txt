@@ -2,7 +2,6 @@ MinVer: [input] MSBuildProjectDirectory={path}
   MinVer: [input] MinVerAutoIncrement=minor
   MinVer: [input] MinVerBuildMetadata=build.6
   MinVer: [input] MinVerDefaultPreReleaseIdentifiers=preview.0
-  MinVer: [input] MinVerDefaultPreReleasePhase=
   MinVer: [input] MinVerIgnoreHeight=true
   MinVer: [input] MinVerMinimumMajorMinor=1.0
   MinVer: [input] MinVerTagPrefix=v

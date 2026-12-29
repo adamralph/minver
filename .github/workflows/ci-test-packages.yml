@@ -13,15 +13,15 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - os: macos-26
+          - os: xcode-27
             sdk: "11.0.101"
-          - os: ubuntu-24.04
+          - os: ubuntu-26.04
             sdk: "10.0.405"
-          - os: ubuntu-24.04
+          - os: ubuntu-26.04
             sdk: "11.0.101"
-          - os: ubuntu-24.04-arm
+          - os: ubuntu-26.04-arm
             sdk: "10.0.405"
-          - os: ubuntu-24.04-arm
+          - os: ubuntu-26.04-arm
             sdk: "11.0.101"
             upload-packages: true
           - os: windows-2025

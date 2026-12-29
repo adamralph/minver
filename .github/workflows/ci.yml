@@ -9,7 +9,7 @@ env:
   DOTNET_NOLOGO: true
 jobs:
   ci:
-    runs-on: ubuntu-24.04-arm
+    runs-on: ubuntu-26.04-arm
     steps:
       - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
         with:

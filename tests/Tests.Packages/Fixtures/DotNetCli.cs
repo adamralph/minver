@@ -117,7 +117,7 @@ $$"""
         await File.WriteAllTextAsync(Path.Combine(path, "global.json"), text).ConfigureAwait(false);
     }
 
-    private static async Task CreateNugetConfig(string path, string packageSource)
+    private static Task CreateNugetConfig(string path, string packageSource)
     {
         var text =
 $"""
@@ -133,7 +133,7 @@ $"""
 </configuration>
 """;
 
-        await File.WriteAllTextAsync(Path.Combine(path, "NuGet.Config"), text).ConfigureAwait(false);
+        return File.WriteAllTextAsync(Path.Combine(path, "NuGet.Config"), text);
     }
 
     public static async Task<(Package? Package, string StandardOutput, string StandardError)> BuildProject(string path, Func<int, bool>? handleExitCode = null, params (string, string)[] envVars)

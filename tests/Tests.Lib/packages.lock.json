@@ -155,14 +155,14 @@
       "minver.lib": {
         "type": "Project",
         "dependencies": {
-          "NuGet.Versioning": "[7.3.0, )"
+          "NuGet.Versioning": "[8.0.1, )"
         }
       },
       "NuGet.Versioning": {
         "type": "CentralTransitive",
-        "requested": "[7.3.0, )",
-        "resolved": "7.3.0",
-        "contentHash": "iOQPAdnVgj2U+K3AcdGGGcdS1tWyh3nvr64eqTDFCsDuHySBXSHRhl7eR8hdc0BZHxDjacRstbuaJKCurt2oPw=="
+        "requested": "[8.0.1, )",
+        "resolved": "8.0.1",
+        "contentHash": "wZgNkIgvMznTQ4LCD9CA8+XjvovmvgoqNzAGpacj8jX5MLRFHnrbtIht87dbecGgQLt/uCZ2FjT4hMSVuFpUcA=="
       },
       "SimpleExec": {
         "type": "CentralTransitive",
@@ -331,14 +331,14 @@
       "minver.lib": {
         "type": "Project",
         "dependencies": {
-          "NuGet.Versioning": "[7.3.0, )"
+          "NuGet.Versioning": "[8.0.1, )"
         }
       },
       "NuGet.Versioning": {
         "type": "CentralTransitive",
-        "requested": "[7.3.0, )",
-        "resolved": "7.3.0",
-        "contentHash": "iOQPAdnVgj2U+K3AcdGGGcdS1tWyh3nvr64eqTDFCsDuHySBXSHRhl7eR8hdc0BZHxDjacRstbuaJKCurt2oPw=="
+        "requested": "[8.0.1, )",
+        "resolved": "8.0.1",
+        "contentHash": "wZgNkIgvMznTQ4LCD9CA8+XjvovmvgoqNzAGpacj8jX5MLRFHnrbtIht87dbecGgQLt/uCZ2FjT4hMSVuFpUcA=="
       },
       "SimpleExec": {
         "type": "CentralTransitive",

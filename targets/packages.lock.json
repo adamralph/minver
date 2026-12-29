@@ -4,9 +4,9 @@
     "net11.0": {
       "Bullseye": {
         "type": "Direct",
-        "requested": "[6.3.0-rc.1, )",
-        "resolved": "6.3.0-rc.1",
-        "contentHash": "r5gfYGJnEhC4CAfe1N+RzisKfLv0nFGnm3xI8SxwxUZ24+Bj+iBlPnsFeuu+t1Xxl+1I53yi2iqmipTcJTrAsg=="
+        "requested": "[6.3.0, )",
+        "resolved": "6.3.0",
+        "contentHash": "yK14DF1aGvyGxIDFwApU1+YJcnXRmuVhGdz7js7eVTBnLvl/4rg20jb43YDhFvifcx7tRD4iOzF6ykoLdvWNfw=="
       },
       "Enamel": {
         "type": "Direct",
@@ -16,9 +16,9 @@
       },
       "Microsoft.VisualStudio.Threading.Analyzers": {
         "type": "Direct",
-        "requested": "[18.7.23, )",
-        "resolved": "18.7.23",
-        "contentHash": "dyj6z8m+LFjpeH69hdnciCcRCmD0YgMlvuQEywiEshjqj/blgQ+PuWX8Vd5gkWQFoBN4e+TFxx6DvGNSv/gIKg=="
+        "requested": "[18.13.4, )",
+        "resolved": "18.13.4",
+        "contentHash": "R/EkzNp9FRxDC5m81PVtytvlXgy04CKEv6YL4gvcooK1/UcfFfMyN6dec27O4kcmRc7dhooZZ2jkRsE2Ajv9uw=="
       },
       "Sealant": {
         "type": "Direct",

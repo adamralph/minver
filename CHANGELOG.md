@@ -5,8 +5,13 @@
 ### Enhancements
 
 - [#1306: [2026-11-10] Upgrade from Microsoft.Build.Utilities.Core 17.8.x to 18.0.x](https://github.com/adamralph/minver/issues/1306)
-- [#1343: **[BREAKING]** Remove MinVerDefaultPreReleasePhase](https://github.com/adamralph/minver/issues/1343)
 - [#1411: **[BREAKING]** Target .NET 11 and remove .NET 8 and .NET 9 targets](https://github.com/adamralph/minver/pull/1411)
+- [#1430: update NuGet.Versioning from 7.3.0 to 8.0.1](https://github.com/adamralph/minver/pull/1430)
+- [#1431: update System.CommandLine from 2.0.12 to 3.0.1](https://github.com/adamralph/minver/pull/1431)
+
+### Other
+
+- [#1343: **[BREAKING]** Remove MinVerDefaultPreReleasePhase](https://github.com/adamralph/minver/issues/1343)
 
 ## 8.0.0
 
